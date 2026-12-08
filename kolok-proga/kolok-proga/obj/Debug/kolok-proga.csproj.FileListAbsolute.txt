@@ -1,0 +1,8 @@
+C:\Users\stud\Documents\kumaritova\kolok-proga\kolok-proga\bin\Debug\kolok-proga.exe.config
+C:\Users\stud\Documents\kumaritova\kolok-proga\kolok-proga\bin\Debug\kolok-proga.exe
+C:\Users\stud\Documents\kumaritova\kolok-proga\kolok-proga\bin\Debug\kolok-proga.pdb
+C:\Users\stud\Documents\kumaritova\kolok-proga\kolok-proga\obj\Debug\kolok-proga.csproj.AssemblyReference.cache
+C:\Users\stud\Documents\kumaritova\kolok-proga\kolok-proga\obj\Debug\kolok-proga.csproj.CoreCompileInputs.cache
+C:\Users\stud\Documents\kumaritova\kolok-proga\kolok-proga\obj\Debug\kolok-proga.exe
+C:\Users\stud\Documents\kumaritova\kolok-proga\kolok-proga\obj\Debug\kolok-proga.pdb
+C:\Users\stud\Documents\kumaritova\kolok-proga\kolok-proga\obj\Debug\kolok-proga.exe.config
